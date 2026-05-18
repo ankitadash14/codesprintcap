@@ -5,7 +5,7 @@ sap.ui.define([
 
   return BaseController.extend("com.mindsprint.codesprint.controller.App", {
       onInit() {
-        //check if the user is logged
+        //check if the user is logged in
       }
   });
 });
